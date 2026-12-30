@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Home -->
+    <string name="home_headline">Birlikte tahmin edin</string>
+    <string name="home_intro">Herkes bir kart seçer, kartlar aynı anda açılır, takım bir sayıda anlaşır.</string>
+    <string name="home_no_server">Bu derleme bir sunucuya bağlı değil, bu yüzden odalar kullanılamıyor. Nasıl bağlanacağı kaynak koddaki docs/FIREBASE_SETUP.md dosyasında anlatılıyor.</string>
+    <string name="history_title">Geçmiş oturumlar</string>
+    <string name="history_empty">Biten oturumlar burada görünür. Yalnızca bu cihazda saklanırlar.</string>
+
+    <!-- Create and join -->
+    <string name="create_title">Oturum başlat</string>
+    <string name="create_submit">Odayı aç</string>
+    <string name="join_title">Kodla katıl</string>
+    <string name="join_submit">Katıl</string>
+    <string name="field_name">Adınız</string>
+    <string name="field_title">Oturum başlığı</string>
+    <string name="field_title_hint">Herkes görür, özette de yer alır.</string>
+    <string name="field_passcode">Parola</string>
+    <string name="field_passcode_create_hint">İsteğe bağlı. Takım arkadaşlarınız oda koduyla birlikte bunu da girer. Uygulama parolayı bir daha göstermez.</string>
+    <string name="field_passcode_join_hint">Yönetici parola belirlemediyse boş bırakın.</string>
+    <string name="field_code">Oda kodu</string>
+    <string name="field_code_hint">Altı harf ve rakam. Yönetici kodu odada görür.</string>
+    <string name="field_stories">Hikâye ekle</string>
+    <string name="field_stories_hint">Her satıra bir tane. Liste yapıştırabilirsiniz.</string>
+    <string name="stories_count">Hikâyeler (%1$d)</string>
+    <string name="error_name">Takımın sizi tanıması için adınızı yazın.</string>
+    <string name="error_title">Oturum için bir başlık yazın.</string>
+    <string name="error_code">Kod eksik. Altı harf ve rakamdan oluşur.</string>
+    <string name="error_stories">Tahmin edilecek en az bir hikâye ekleyin.</string>
+    <string name="stories_full">Liste dolu. Sınır: %1$d</string>
+
+    <!-- Room -->
+    <string name="room_connecting">Bağlanıyor</string>
+    <string name="room_connecting_text">Oda yükleniyor…</string>
+    <string name="room_connecting_slow">Bu her zamankinden uzun sürüyor. Ağ bağlantınızı kontrol edin.</string>
+    <string name="room_unavailable">Oda kullanılamıyor</string>
+    <string name="room_reconnecting">Bağlantı koptu. Yeniden bağlanırken son bilinen durumu görüyorsunuz.</string>
+    <string name="room_code">Kod: %1$s</string>
+    <string name="room_invitation">“%1$s” tahmin oturumumuza PlanDeck ile katılın. Oda kodu: %2$s. Parola varsa yöneticiden öğrenebilirsiniz.</string>
+    <string name="room_alone">Takım arkadaşlarınız bu kodla katılır</string>
+    <string name="room_story_position">Hikâye %1$d / %2$d</string>
+    <string name="room_host_missing">Yönetici çevrimdışı. Devam etmek için birinin yönetimi alması gerekiyor.</string>
+    <string name="room_host_fallback">yönetici</string>
+    <string name="seat_self">%1$s (siz)</string>
+    <string name="seat_description">%1$s: %2$s</string>
+    <string name="seat_description_host">%1$s, yönetici: %2$s</string>
+    <string name="seat_voted">oy verdi</string>
+    <string name="seat_thinking">düşünüyor</string>
+    <string name="seat_offline">çevrimdışı</string>
+    <string name="seat_no_vote">oy vermedi</string>
+    <string name="deck_prompt">Bir kart seçin</string>
+    <string name="deck_prompt_voted">Kartlar açılana kadar seçiminizi değiştirebilirsiniz</string>
+    <string name="card_question">Soru işareti, daha fazla bilgiye ihtiyacım var</string>
+    <string name="card_infinity">Sonsuz, tahmin edilemeyecek kadar büyük</string>
+    <string name="card_coffee">Kahve, molaya ihtiyacım var</string>
+    <string name="waiting_for_own_vote">Takımınız kartınızı bekliyor</string>
+    <string name="waiting_for_reveal">Kartları açacak kişi: %1$s</string>
+    <string name="waiting_for_host">Oturum duraklatıldı</string>
+    <string name="waiting_for_estimate">Tahmini kaydedecek kişi: %1$s</string>
+
+    <!-- Result -->
+    <string name="result_consensus">Herkes %1$d seçti</string>
+    <string name="result_most_voted">En çok oyu %1$d aldı</string>
+    <string name="result_tie">Berabere: %1$s</string>
+    <string name="result_no_votes">Kimse oy vermedi</string>
+    <string name="result_no_number">Hiçbir sayı seçilmedi</string>
+    <string name="result_row_description">%1$s: %2$s</string>
+    <string name="result_choose">Hangi tahminde anlaştınız?</string>
+    <string name="signal_too_big">Biri bu hikâyenin tahmin edilemeyecek kadar büyük olduğunu düşünüyor. Bölünebilir mi?</string>
+    <string name="signal_unclear">Biri tahmin etmeden önce daha fazla bilgiye ihtiyaç duyuyor.</string>
+    <string name="signal_wide_spread">Oylar birbirinden uzak. Önce şu kişiler nedenini anlatsın: %1$s</string>
+    <string name="signal_break">Biri mola vermek istiyor.</string>
+    <string name="stories_title">Hikâyeler</string>
+    <string name="stories_host_hint">Sıradaki hikâyeyi seçmek için dokunun. Mevcut oylar silinir.</string>
+    <string name="stories_current">Şu an tahmin ediliyor</string>
+    <string name="not_estimated">tahmin edilmedi</string>
+    <string name="leave_title">Odadan ayrılmak istiyor musunuz?</string>
+    <string name="leave_title_host">Ayrılmak mı, bitirmek mi?</string>
+    <string name="leave_text">Oturum sizsiz devam eder. Şimdiye kadarki tahminler bu cihaza kaydedilir.</string>
+    <string name="leave_text_host">Ayrılırsanız bir takım arkadaşınız yönetimi alabilir. Oturumu bitirirseniz oda herkes için silinir. Şimdiye kadarki tahminler her cihaza kaydedilir.</string>
+
+    <!-- Summary -->
+    <string name="summary_title">Oturum özeti</string>
+    <string name="share_total">Toplam: %1$s</string>
+    <string name="delete_title">Bu oturum silinsin mi?</string>
+    <string name="delete_text">Tahminler bu cihazdan silinir. Bu işlem geri alınamaz.</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Ayarlar</string>
+    <string name="settings_theme">Tema</string>
+    <string name="settings_language">Dil</string>
+    <string name="settings_privacy">Adlar, hikâye başlıkları ve oylar, yönetici oturumu bitirene kadar sunucuda tutulur. Geçmiş oturumlar bu cihazda kalır.</string>
+    <string name="theme_system">Cihazla aynı</string>
+    <string name="theme_light">Açık</string>
+    <string name="theme_dark">Koyu</string>
+    <string name="language_system">Cihazla aynı</string>
+
+    <!-- Actions -->
+    <string name="action_back">Geri</string>
+    <string name="action_back_to_start">Başa dön</string>
+    <string name="action_cancel">Vazgeç</string>
+    <string name="action_done">Tamam</string>
+    <string name="action_share">Paylaş</string>
+    <string name="action_delete">Sil</string>
+    <string name="action_invite">Takım arkadaşı davet et</string>
+    <string name="action_show_stories">Hikâyeleri göster</string>
+    <string name="action_add_stories">Listeye ekle</string>
+    <string name="action_remove_story">Kaldır: %1$s</string>
+    <string name="action_estimate_story">bu hikâyeyi tahmin etmek</string>
+    <string name="action_leave">Ayrıl</string>
+    <string name="action_end_session">Oturumu bitir</string>
+    <string name="action_take_over">Yönetimi al</string>
+    <string name="action_start_timer">Süreyi başlat</string>
+    <string name="action_reveal">Kartları aç</string>
+    <string name="action_vote_again">Yeniden oyla</string>
+    <string name="action_save_and_next">Kaydet ve ilerle</string>
+    <string name="action_save_and_finish">Kaydet ve bitir</string>
+    <string name="state_working">İşleniyor</string>
+
+    <!-- Failures -->
+    <string name="failure_offline">Bağlantı yok. Ağınızı kontrol edip yeniden deneyin.</string>
+    <string name="failure_join_rejected">Odaya girilemedi. Kodu ve parolayı kontrol edin ya da yöneticiye oturumun hâlâ açık olup olmadığını sorun.</string>
+    <string name="failure_not_allowed">İşlem tamamlanamadı. Tur ilerlemiş olabilir.</string>
+    <string name="failure_unavailable">Sunucu şu anda kullanılamıyor. Daha sonra yeniden deneyin.</string>
+
+    <plurals name="points">
+        <item quantity="one">%1$d puan</item>
+        <item quantity="other">%1$d puan</item>
+    </plurals>
+
+    <plurals name="error_too_many_stories">
+        <item quantity="one">%1$d hikâye fazla. Bir oturumda en fazla %2$d hikâye olabilir.</item>
+        <item quantity="other">%1$d hikâye fazla. Bir oturumda en fazla %2$d hikâye olabilir.</item>
+    </plurals>
+
+    <plurals name="summary_estimated">
+        <item quantity="one">%2$d hikâyeden %1$d tanesi tahmin edildi</item>
+        <item quantity="other">%2$d hikâyeden %1$d tanesi tahmin edildi</item>
+    </plurals>
+
+    <plurals name="room_vote_count">
+        <item quantity="one">%2$d kişiden %1$d kişi oy verdi</item>
+        <item quantity="other">%2$d kişiden %1$d kişi oy verdi</item>
+    </plurals>
+
+    <plurals name="votes">
+        <item quantity="one">%1$d oy</item>
+        <item quantity="other">%1$d oy</item>
+    </plurals>
+
+    <plurals name="seconds_left">
+        <item quantity="one">%1$d saniye kaldı</item>
+        <item quantity="other">%1$d saniye kaldı</item>
+    </plurals>
+</resources>

@@ -1,0 +1,56 @@
+# Gradle and build output
+.gradle/
+build/
+.kotlin/
+/captures/
+.externalNativeBuild/
+.cxx/
+*.apk
+*.aab
+*.ap_
+*.dex
+*.hprof
+output-metadata.json
+
+# Machine-specific configuration
+local.properties
+.env
+.env.*
+!.env.example
+
+# Service configuration: copy app/google-services.example.json instead
+google-services.json
+GoogleService-Info.plist
+*service-account*.json
+*serviceAccount*.json
+*firebase-adminsdk*.json
+
+# Signing material
+*.jks
+*.keystore
+*.p12
+*.pfx
+*.pem
+*.key
+keystore.properties
+signing.properties
+
+# IDE and OS
+.idea/
+*.iml
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Local tooling
+*.log
+*.orig
+*.bak
+hs_err_pid*
+replay_pid*
+
+# Firebase emulator and Node (security rule tests)
+node_modules/
+.firebase/
+.firebaserc
+firebase-export-*/

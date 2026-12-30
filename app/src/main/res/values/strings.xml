@@ -1,0 +1,160 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name" translatable="false">PlanDeck</string>
+
+    <!-- Home -->
+    <string name="home_headline">Estimate together</string>
+    <string name="home_intro">Everyone picks a card, all cards turn over at once, and the team agrees on a number.</string>
+    <string name="home_no_server">This build is not connected to a server, so rooms are not available. docs/FIREBASE_SETUP.md in the source code explains how to connect one.</string>
+    <string name="history_title">Past sessions</string>
+    <string name="history_empty">Finished sessions appear here. They are stored on this device only.</string>
+
+    <!-- Create and join -->
+    <string name="create_title">Start a session</string>
+    <string name="create_submit">Open the room</string>
+    <string name="join_title">Join with a code</string>
+    <string name="join_submit">Join</string>
+    <string name="field_name">Your name</string>
+    <string name="field_title">Session title</string>
+    <string name="field_title_hint">Everyone sees it, also in the summary.</string>
+    <string name="field_passcode">Passcode</string>
+    <string name="field_passcode_create_hint">Optional. Teammates need it together with the room code, and the app does not show it again.</string>
+    <string name="field_passcode_join_hint">Leave empty if the host did not set one.</string>
+    <string name="field_code">Room code</string>
+    <string name="field_code_hint">Six letters and digits. The host sees the code in the room.</string>
+    <string name="field_stories">Add stories</string>
+    <string name="field_stories_hint">One per line. You can paste a list.</string>
+    <string name="stories_count">Stories (%1$d)</string>
+    <string name="error_name">Enter your name so the team can recognise you.</string>
+    <string name="error_title">Enter a title for the session.</string>
+    <string name="error_code">The code is not complete. It has six letters and digits.</string>
+    <string name="error_stories">Add at least one story to estimate.</string>
+    <string name="stories_full">The list is full. The limit is %1$d.</string>
+
+    <!-- Room -->
+    <string name="room_connecting">Connecting</string>
+    <string name="room_connecting_text">Loading the room…</string>
+    <string name="room_connecting_slow">This takes longer than usual. Check your network connection.</string>
+    <string name="room_unavailable">Room not available</string>
+    <string name="room_reconnecting">Connection lost. You see the last known state while the app reconnects.</string>
+    <string name="room_code">Code: %1$s</string>
+    <string name="room_invitation">Join our estimation session “%1$s” in PlanDeck. Room code: %2$s. If the room has a passcode, the host will tell you.</string>
+    <string name="room_alone">Your teammates join with this code</string>
+    <string name="room_story_position">Story %1$d of %2$d</string>
+    <string name="room_host_missing">The host is away. Someone has to take over to continue.</string>
+    <string name="room_host_fallback">the host</string>
+    <string name="seat_self">%1$s (you)</string>
+    <string name="seat_description">%1$s: %2$s</string>
+    <string name="seat_description_host">%1$s, host: %2$s</string>
+    <string name="seat_voted">has voted</string>
+    <string name="seat_thinking">is thinking</string>
+    <string name="seat_offline">is offline</string>
+    <string name="seat_no_vote">did not vote</string>
+    <string name="deck_prompt">Choose a card</string>
+    <string name="deck_prompt_voted">You can change your card until the reveal</string>
+    <string name="card_question">Question mark, I need more information</string>
+    <string name="card_infinity">Infinity, too big to estimate</string>
+    <string name="card_coffee">Coffee, I need a break</string>
+    <string name="waiting_for_own_vote">Your team is waiting for your card</string>
+    <string name="waiting_for_reveal">%1$s reveals the cards</string>
+    <string name="waiting_for_host">The session is paused</string>
+    <string name="waiting_for_estimate">%1$s saves the estimate</string>
+
+    <!-- Result -->
+    <string name="result_consensus">Everyone chose %1$d</string>
+    <string name="result_most_voted">Most votes for %1$d</string>
+    <string name="result_tie">Tie: %1$s</string>
+    <string name="result_no_votes">Nobody voted</string>
+    <string name="result_no_number">No number was chosen</string>
+    <string name="result_row_description">%1$s: %2$s</string>
+    <string name="result_choose">Which estimate did you agree on?</string>
+    <string name="signal_too_big">Someone thinks this story is too big to estimate. Could it be split?</string>
+    <string name="signal_unclear">Someone needs more information before estimating.</string>
+    <string name="signal_wide_spread">The votes are far apart. Let these teammates explain first: %1$s</string>
+    <string name="signal_break">Someone would like a break.</string>
+    <string name="stories_title">Stories</string>
+    <string name="stories_host_hint">Tap a story to estimate it next. This clears the current votes.</string>
+    <string name="stories_current">Now estimating</string>
+    <string name="not_estimated">not estimated</string>
+    <string name="leave_title">Leave the room?</string>
+    <string name="leave_title_host">Leave or end the session?</string>
+    <string name="leave_text">The session continues without you. Estimates so far are saved on this device.</string>
+    <string name="leave_text_host">If you leave, a teammate can take over. If you end the session, the room is deleted for everyone. Estimates so far are saved on each device.</string>
+
+    <!-- Summary -->
+    <string name="summary_title">Session summary</string>
+    <string name="share_total">Total: %1$s</string>
+    <string name="delete_title">Delete this session?</string>
+    <string name="delete_text">The estimates are removed from this device. This cannot be undone.</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_theme">Theme</string>
+    <string name="settings_language">Language</string>
+    <string name="settings_privacy">Names, story titles and votes are stored on the server until the host ends the session. Past sessions stay on this device.</string>
+    <string name="settings_version" translatable="false">%1$s %2$s</string>
+    <string name="theme_system">Same as device</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_dark">Dark</string>
+    <string name="language_system">Same as device</string>
+    <string name="language_english" translatable="false">English</string>
+    <string name="language_turkish" translatable="false">Türkçe</string>
+
+    <!-- Actions -->
+    <string name="action_back">Back</string>
+    <string name="action_back_to_start">Back to start</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_done">Done</string>
+    <string name="action_share">Share</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_invite">Invite teammates</string>
+    <string name="action_show_stories">Show stories</string>
+    <string name="action_add_stories">Add to the list</string>
+    <string name="action_remove_story">Remove %1$s</string>
+    <string name="action_estimate_story">estimate this story</string>
+    <string name="action_leave">Leave</string>
+    <string name="action_end_session">End session</string>
+    <string name="action_take_over">Take over as host</string>
+    <string name="action_start_timer">Start timer</string>
+    <string name="action_reveal">Reveal cards</string>
+    <string name="action_vote_again">Vote again</string>
+    <string name="action_save_and_next">Save and next</string>
+    <string name="action_save_and_finish">Save and finish</string>
+    <string name="state_working">Working</string>
+
+    <!-- Failures -->
+    <string name="failure_offline">No connection. Check your network and try again.</string>
+    <string name="failure_join_rejected">Could not enter the room. Check the code and passcode, or ask the host whether the session is still open.</string>
+    <string name="failure_not_allowed">That did not go through. The round may already have moved on.</string>
+    <string name="failure_unavailable">The server is not available. Try again later.</string>
+
+    <plurals name="points">
+        <item quantity="one">%1$d point</item>
+        <item quantity="other">%1$d points</item>
+    </plurals>
+
+    <plurals name="error_too_many_stories">
+        <item quantity="one">%1$d story too many. A session can have up to %2$d.</item>
+        <item quantity="other">%1$d stories too many. A session can have up to %2$d.</item>
+    </plurals>
+
+    <plurals name="summary_estimated">
+        <item quantity="one">%1$d of %2$d story estimated</item>
+        <item quantity="other">%1$d of %2$d stories estimated</item>
+    </plurals>
+
+    <plurals name="room_vote_count">
+        <item quantity="one">%1$d of %2$d voted</item>
+        <item quantity="other">%1$d of %2$d voted</item>
+    </plurals>
+
+    <plurals name="votes">
+        <item quantity="one">%1$d vote</item>
+        <item quantity="other">%1$d votes</item>
+    </plurals>
+
+    <plurals name="seconds_left">
+        <item quantity="one">%1$d second left</item>
+        <item quantity="other">%1$d seconds left</item>
+    </plurals>
+</resources>

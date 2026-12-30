@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Only for the launcher icon, splash screen and window background. Everything else uses ui/theme. -->
+    <color name="table_felt">#1D2257</color>
+    <color name="window_background">#F7F8FD</color>
+</resources>
