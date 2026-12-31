@@ -12,8 +12,8 @@
     "test:app": "firebase emulators:exec --project demo-plandeck --only auth,database \"../gradlew -p .. testDebugUnitTest --tests '*FirebaseRoomRepositoryTest' --rerun\""
   },
   "devDependencies": {
-    "@firebase/rules-unit-testing": "5.0.2",
-    "firebase": "12.19.0",
+    "@firebase/rules-unit-testing": "6.0.0",
+    "firebase": "13.5.1",
     "firebase-tools": "16.0.1"
   }
 }
